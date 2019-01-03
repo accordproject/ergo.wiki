@@ -16,7 +16,7 @@ This contains a wishlist for upcoming versions of Ergo. None of those mean any g
 
 ### Tooling
 
-- New testing infrastructure:
+- (*WIP*) New testing infrastructure:
   - run javascript (ES5/ES6/Cicero)
   - run reference eval (Coq/ocaml)
   - run java
