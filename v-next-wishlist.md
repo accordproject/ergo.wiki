@@ -1,4 +1,4 @@
-This contains a wishlist for upcoming versions of Ergo. None of those mean any guarantee on features actually shipping with each version, and the list is subject to change at any time.
+This contains a wishlist for upcoming versions of Ergo. This list is subject to change at any time.
 
 ## v0.6.*
 
