@@ -2,7 +2,7 @@ Welcome to the Ergo wiki!
 
 This contains a wishlist for upcoming versions of Ergo. None of those mean any guarantee on features actually shipping with each version, and the list is subject to change at any time.
 
-# v0.6:
+## v0.6.*
 
 - Date&time support: more complete & aligned with public common/time.cto model. https://github.com/accordproject/ergo/issues/483 / https://github.com/accordproject/ergo/issues/345 (*WIP*)
 - Support for enums. https://github.com/accordproject/ergo/issues/3
