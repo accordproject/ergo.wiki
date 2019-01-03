@@ -6,10 +6,10 @@ This contains a wishlist for upcoming versions of Ergo. None of those mean any g
 
 ### Language
 
-- (*WIP*) Overloaded operators. [#375](https://github.com/accordproject/ergo/issues/375)
-- Support for enums. https://github.com/accordproject/ergo/issues/3
-- (*WIP*) Date&time support: more complete & aligned with public common/time.cto model. https://github.com/accordproject/ergo/issues/483 / https://github.com/accordproject/ergo/issues/345
-- Expression sublanguage for modifying state. https://github.com/accordproject/ergo/issues/143
+- (*WIP*) Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375)
+- Support for enums [#3](https://github.com/accordproject/ergo/issues/3)
+- (*WIP*) Date&time support: more complete & aligned with public common/time.cto model [#483](https://github.com/accordproject/ergo/issues/483), [#345](https://github.com/accordproject/ergo/issues/345)
+- Expression sublanguage for modifying state [#143](https://github.com/accordproject/ergo/issues/143)
 - Revised dispatch, ready to replace Cicero engine dispatch
 
 ### Compiler
@@ -31,4 +31,4 @@ This contains a wishlist for upcoming versions of Ergo. None of those mean any g
 
 ### Bug fixes
 
-- Long standing bug on inheritance hierarchy in JS runtime. https://github.com/accordproject/ergo/issues/58
+- Long standing bug on inheritance hierarchy in JS runtime [#58](https://github.com/accordproject/ergo/issues/58)
