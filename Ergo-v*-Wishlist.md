@@ -6,7 +6,7 @@ This contains a wishlist for upcoming versions of Ergo. None of those mean any g
 
 ### Language
 
-- (*WIP*) Overloaded operators. https://github.com/accordproject/ergo/issues/375
+- (*WIP*) Overloaded operators. #375
 - Support for enums. https://github.com/accordproject/ergo/issues/3
 - (*WIP*) Date&time support: more complete & aligned with public common/time.cto model. https://github.com/accordproject/ergo/issues/483 / https://github.com/accordproject/ergo/issues/345
 - Expression sublanguage for modifying state. https://github.com/accordproject/ergo/issues/143
