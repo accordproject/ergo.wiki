@@ -25,7 +25,7 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 ### Bug fixes
 
 - Long standing bug on inheritance hierarchy in JS runtime [#58](https://github.com/accordproject/ergo/issues/58)
-- Bug accessing fields from records [#385]https://github.com/accordproject/ergo/issues/385
+- Bug accessing fields from records [#385](https://github.com/accordproject/ergo/issues/385)
 
 ## v0.7.*
 
