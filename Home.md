@@ -1,4 +1,4 @@
-# Ergo Development Wiki
+### Ergo Development Wiki
 
 This page contains technical notes for the development versions of Ergo.
 
