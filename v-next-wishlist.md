@@ -4,7 +4,20 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 ### Language
 
-- Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375)
+- Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375) Migration notes:
+```
+2 +i 3  -> 2 + 3
+2 -i 3  -> 2 - 3
+2 *i 3  -> 2 * 3
+2 /i 3  -> 2 / 3
+
+2 >=i 3 -> 2 >= 3
+2 >i 3  -> 2 > 3
+2 <=i 3 -> 2 <= 3
+2 <i 3  -> 2 < 3
+
+-i 1    -> -1
+```
 - DateTime support:
   - Ergo Duration operations use common/time.cto model [#345](https://github.com/accordproject/ergo/issues/345)
   - Distinguish between `Duration` and `TimePeriod` [#483](https://github.com/accordproject/ergo/issues/483)
