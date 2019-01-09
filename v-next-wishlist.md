@@ -5,79 +5,14 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 ### Language
 
 - Overloaded operators ([#375](https://github.com/accordproject/ergo/issues/375)).
-  - To migrate from Ergo 0.5 to Ergo 0.6:
-```
-2 +i 3  -> 2 + 3
-2 -i 3  -> 2 - 3
-2 *i 3  -> 2 * 3
-2 /i 3  -> 2 / 3
-
-2 >=i 3 -> 2 >= 3
-2 >i 3  -> 2 > 3
-2 <=i 3 -> 2 <= 3
-2 <i 3  -> 2 < 3
-
--i 1    -> -1
-```
 - DateTime support:
   - Ergo Duration operations use common/time.cto model [#345](https://github.com/accordproject/ergo/issues/345)
   - Distinguish between `Duration` and `TimePeriod` [#483](https://github.com/accordproject/ergo/issues/483)
-  - To migrate from Ergo 0.5 to Ergo 0.6, add:
-```
-import org.accordproject.time.*
-```
-  - New interface:
-```
-namespace org.accordproject.time
-
-// DateTime operations
-// Current DateTime
-define function now() : DateTime
-// Parse a DateTime
-define function dateTime(x:String) : DateTime
-
-// DateTime components
-define function getSecond(x:DateTime) : Long
-define function getMinute(x:DateTime) : Long
-define function getHour(x:DateTime) : Long
-define function getDay(x:DateTime) : Long
-define function getWeek(x:DateTime) : Long
-define function getMonth(x:DateTime) : Long
-define function getQuarter(x:DateTime) : Long
-define function getYear(x:DateTime) : Long
-
-// Comparisons between dates
-define function isAfter(x:DateTime, y:DateTime) : Boolean
-define function isBefore(x:DateTime, y:DateTime) : Boolean
-define function isSame(x:DateTime, y:DateTime) : Boolean
-
-// Cast a duration to a given temporal unit
-define function durationAs(du:Duration, u:TemporalUnit) : Duration
-
-// Duration difference between two dates
-define function diffDurationAs(x:DateTime, y:DateTime, z:TemporalUnit) : Duration
-define function diffDuration(x:DateTime, y:DateTime) : Duration // Defaults to seconds
-
-// Period difference between two dates
-define function diffPeriodAs(x:DateTime, y:DateTime, z:TemporalUnit) : Period
-
-// Add and subtract durations
-define function add(x:DateTime, y:Duration) : DateTime
-define function subtract(x:DateTime, y:Duration) : DateTime
-
-// Add and subtract periods
-define function addPeriod(x:DateTime, y:Period) : DateTime
-define function subtractPeriod(x:DateTime, y:Period) : DateTime
-
-// Move the date to the closest start or end of a period
-define function startOf(x:DateTime, y:PeriodUnit) : DateTime
-define function endOf(x:DateTime, y:PeriodUnit) : DateTime
-```
 - (*WIP*) Revised dispatch, ready to replace Cicero engine dispatch
 
 ### Testing
 
-- Now uses [Cucumber](https://docs.cucumber.io) for functional tests! Example: [installmentsale_normal.feature](https://github.com/accordproject/ergo/blob/ergo-0.6/packages/ergo-engine/test/cucumbers/installmentsale_normal.feature)
+- Now uses [Cucumber](https://docs.cucumber.io) for functional tests!
 
 ### Bug fixes
 
