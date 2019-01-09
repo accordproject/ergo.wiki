@@ -1,14 +1,25 @@
 This contains a wishlist for upcoming versions of Ergo. This list is subject to change at any time.
 
-## v0.6.*
+## v0.6.0
 
 ### Language
 
-- (*DONE*) Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375)
-- (*DONE*) Date&time support: more complete & aligned with public common/time.cto model [#483](https://github.com/accordproject/ergo/issues/483), [#345](https://github.com/accordproject/ergo/issues/345)
-- Revised dispatch, ready to replace Cicero engine dispatch
-- (*At risk*) Support for enums [#3](https://github.com/accordproject/ergo/issues/3)
-- (*At risk*) Expression sublanguage for modifying state [#143](https://github.com/accordproject/ergo/issues/143)
+- Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375)
+- Date&time support: more complete & aligned with public common/time.cto model [#483](https://github.com/accordproject/ergo/issues/483), [#345](https://github.com/accordproject/ergo/issues/345)
+- (*TBD*) Revised dispatch, ready to replace Cicero engine dispatch
+
+### Testing
+
+- Now uses Cucumber for functional tests
+
+### Bug fixes
+
+- Passing inheritance hierarchy to JavaScript target at runtime [#58](https://github.com/accordproject/ergo/issues/58)
+- Accessing fields from records [#385](https://github.com/accordproject/ergo/issues/385)
+- Type checking for Long [#488](https://github.com/accordproject/ergo/issues/488)
+- Type checking for match over optionals [#502](https://github.com/accordproject/ergo/issues/502), [#387](https://github.com/accordproject/ergo/issues/387)
+
+## v0.6.*
 
 ### Compiler
 
@@ -27,17 +38,12 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
   - Switch to dune build system
   - Always full build from source (remove generated `.js` artifacts from github)
 
-### Bug fixes
-
-- (*DONE*) Long standing bug on inheritance hierarchy in JS runtime [#58](https://github.com/accordproject/ergo/issues/58)
-- (*DONE*) Bug accessing fields from records [#385](https://github.com/accordproject/ergo/issues/385)
-- (*DONE*) Type checker bug for Long [#488](https://github.com/accordproject/ergo/issues/488)
-
 ## v0.7.*
 
 ### Language
 
-- Revision to pattern matching (type aware, cleaner) and optional support
+- Support for enums [#3](https://github.com/accordproject/ergo/issues/3)
+- Expression sublanguage for modifying state [#143](https://github.com/accordproject/ergo/issues/143)
 - Revise syntax for contract/clauses/request/state
 
 ### Compiler
