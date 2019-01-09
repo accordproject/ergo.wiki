@@ -10,7 +10,7 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 ### Testing
 
-- Now uses Cucumber for functional tests
+- Now uses [Cucumber](https://docs.cucumber.io) for functional tests!
 
 ### Bug fixes
 
