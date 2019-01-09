@@ -4,7 +4,7 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 ### Language
 
-- Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375) Migration notes:
+- Overloaded operators ([#375](https://github.com/accordproject/ergo/issues/375)). Migration notes:
 ```
 2 +i 3  -> 2 + 3
 2 -i 3  -> 2 - 3
@@ -25,7 +25,7 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 ### Testing
 
-- Now uses [Cucumber](https://docs.cucumber.io) for functional tests!
+- Now uses [Cucumber](https://docs.cucumber.io) for functional tests! Example: [installmentsale_normal.feature](https://github.com/accordproject/ergo/blob/ergo-0.6/packages/ergo-engine/test/cucumbers/installmentsale_normal.feature)
 
 ### Bug fixes
 
