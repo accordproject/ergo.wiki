@@ -5,8 +5,11 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 ### Language
 
 - Overloaded operators [#375](https://github.com/accordproject/ergo/issues/375)
-- Date&time support: more complete & aligned with public common/time.cto model [#483](https://github.com/accordproject/ergo/issues/483), [#345](https://github.com/accordproject/ergo/issues/345)
-- (*TBD*) Revised dispatch, ready to replace Cicero engine dispatch
+- DateTime support:
+ - Ergo Duration operations use common/time.cto model [#345](https://github.com/accordproject/ergo/issues/345)
+ - Distinguish between `Duration` and `TimePeriod` [#483]
+(https://github.com/accordproject/ergo/issues/483)
+- (*WIP*) Revised dispatch, ready to replace Cicero engine dispatch
 
 ### Testing
 
