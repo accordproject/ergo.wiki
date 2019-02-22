@@ -21,6 +21,23 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 - Type checking for Long [#488](https://github.com/accordproject/ergo/issues/488)
 - Type checking for match over optionals [#502](https://github.com/accordproject/ergo/issues/502), [#387](https://github.com/accordproject/ergo/issues/387)
 
+## v0.7.0
+
+### Language
+
+- Support for setting the current time and current timezone
+- Fully revised dispatch and init semantics (WIP)
+
+### Compiler
+
+- Expand (dispatch and init synthesis) has been moved to the Ergo Calculus
+
+### Build
+
+- Version upgrades:
+  - Switch to OCaml 4.07.1
+  - Switch to Coq 8.8.2
+
 ## v0.7.*
 
 ### Language
@@ -50,4 +67,3 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
   - Switch to OCaml 4.07.1
   - Switch to Coq 8.8.2
   - Switch to dune build system
-
