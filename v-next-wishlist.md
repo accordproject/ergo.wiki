@@ -27,10 +27,16 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 - Support for setting the current time and current timezone
 - Fully revised dispatch and init semantics (WIP)
+- New builtin function `singleton`: extract item from singleton array
 
 ### Compiler
 
 - Expand (dispatch and init synthesis) has been moved to the Ergo Calculus
+- Dispatch has new semantics, takes type hierarchy into account
+
+### Command line and API
+
+- You can now directly call a specific clause with `invoke`
 
 ### Build
 
@@ -38,7 +44,7 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
   - Switch to OCaml 4.07.1
   - Switch to Coq 8.8.2
 
-## v0.7.*
+## v0.8.*
 
 ### Language
 
