@@ -25,3 +25,10 @@ This contains a wishlist for upcoming versions of Ergo. This list is subject to 
 
 - Always full build from source (remove generated `.js` artifacts from github)
 - Switch to dune build system
+
+## v0.10.*
+
+### Language
+
+- Template markup with Ergo expressions (revised Cicero parse?)
+- 
